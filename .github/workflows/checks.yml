@@ -30,10 +30,10 @@ jobs:
         with:
           name: unsigned-${{ matrix.os }}
           path: |
-            src-tauri/target/release/bundle/**/*.dmg
-            src-tauri/target/release/bundle/**/*.msi
-            src-tauri/target/release/bundle/**/*.exe
-            src-tauri/target/release/bundle/**/*.deb
-            src-tauri/target/release/bundle/**/*.rpm
-            src-tauri/target/release/bundle/**/*.AppImage
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.dmg
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.msi
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.exe
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.deb
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.rpm
+            src-tauri/target/release/bundle/*/Slash Jobs Search*.AppImage
           if-no-files-found: error
