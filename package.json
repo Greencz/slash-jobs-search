@@ -1,0 +1,27 @@
+{
+  "name": "slash-jobs-search",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/*.test.js",
+    "build": "vite build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "fflate": "^0.8.2",
+    "lucide-react": "latest",
+    "papaparse": "^5",
+    "pdfjs-dist": "6.5.438",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "jsdom": "^26",
+    "prettier": "^3",
+    "vite": "^7"
+  }
+}
